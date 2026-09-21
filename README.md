@@ -1,16 +1,24 @@
-## Hi there 👋
+# Jeremy Wijanarko Mulyono
 
-<!--
-**jrmywm/jrmywm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Engineering @ Universitas Indonesia.
 
-Here are some ideas to get you started:
+Currently in Taiwan, working across **cybersecurity, AI/ML, software engineering, and systems**. Experienced in security monitoring, adversary emulation, computer vision, backend development, networking, and embedded systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech
+
+```text
+Languages     Python · C++ · TypeScript · JavaScript · SQL
+AI / ML       PyTorch · YOLO · RAG · LLM Evaluation
+Security      Wazuh · MITRE Caldera · Atomic Red Team · SIEM
+Backend       FastAPI · REST APIs
+Frontend      React
+Systems       Linux · Docker · Git · Networking
+Embedded      ESP32 · FreeRTOS · MQTT · BLE · LoRaWAN
+Data          Pandas · Power BI
+```
+
+## Interests
+
+`AI` · `Security` · `Systems` · `Networking` · `Automation`
+
+---
