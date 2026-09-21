@@ -1,5 +1,3 @@
-# Jeremy Wijanarko Mulyono
-
 Computer Engineering @ Universitas Indonesia.
 
 Currently in Taiwan, working across **cybersecurity, AI/ML, software engineering, and systems**. Experienced in security monitoring, adversary emulation, computer vision, backend development, networking, and embedded systems.
